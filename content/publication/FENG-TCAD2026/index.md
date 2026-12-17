@@ -19,8 +19,7 @@ authors:
 date: '2026-10-04T00:00:00Z'
 #lastmod: 2021-10-07T18:49:05-06:00
 
-#TODO
-doi: ''
+doi: '10.1109/TCAD.2026.3727390'
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2017-01-01T00:00:00Z'
@@ -32,7 +31,7 @@ publishDate: '2017-01-01T00:00:00Z'
 publication_types: ['2']
 
 # Publication name and optional abbreviated publication name.
-publication: '*IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems*, XX(X)'
+publication: '*IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems*, 45(12)'
 publication_short: '*IEEE Trans. Comput. Aided Des. Integr. Circuits Syst.*'
 
 abstract: "We study stochastic verification under tolerant specifications, where unsafe behavior is allowed as long as the total unsafe exposure remains below a prescribed budget with high probability. In discrete time, unsafe exposure is the number of visits to an unsafe set; in continuous time, it is the occupation time spent there. We introduce tolerant barrier certificates, whose key idea is to force the barrier to decrease more aggressively whenever the state is unsafe, so that the barrier compensates for the unsafe exposure accumulated along the trajectory. This construction yields supermartingale-based upper bounds on the probability that the unsafe-exposure budget is exceeded, for both tolerant safety and tolerant reach-avoid properties. We investigate both discrete-time stochastic systems and stochastic differential dynamics, and demonstrate the effectiveness of our approach on a collection of benchmarks."
@@ -56,7 +55,7 @@ links:
     icon: stamp
     name: "Artifact Evaluated"
     url: "https://doi.org/10.5281/zenodo.21555237"
-url_pdf: ''
+url_pdf: '/papers/TCAD2026.pdf'
 url_code: ''
 url_dataset: ''
 url_poster: ''
