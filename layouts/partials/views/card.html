@@ -61,7 +61,7 @@
   <a href="{{ $link }}" {{ $target | safeHTMLAttr }}>
     <div class="img-hover-zoom">
       <img src="{{ $image.RelPermalink }}" height="{{ $image.Height }}" width="{{ $image.Width }}"
-           class="article-banner" style="object-position: {{ $object_position }};" alt="{{ $item.Title }}" loading="lazy">
+           class="article-banner" style="object-position: {{ $object_position }};{{ if eq $item.Params.image.fit "contain" }} object-fit: contain;{{ end }}" alt="{{ $item.Title }}" loading="lazy">
     </div>
   </a>
   {{end}}
