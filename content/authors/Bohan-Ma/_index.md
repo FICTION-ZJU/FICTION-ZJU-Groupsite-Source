@@ -51,8 +51,8 @@ highlight_name: false
 interests:
   - Formal Methods
   - Programming Languages
+  - Probabilistic Program
   - Quantum Computing
-  - Theorem Proving
   - Hybrid Systems
 
 
