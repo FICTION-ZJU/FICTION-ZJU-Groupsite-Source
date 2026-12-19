@@ -10,13 +10,6 @@ authors:
   - Mingshuai Chen
   - Jianwei Yin
   - Li Zhou
-author_notes:
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - 'Corresponding author'
 
 # Use the SPLASH start date for ordering until the PACMPL issue appears.
 date: '2027-10-10T00:00:00Z'
