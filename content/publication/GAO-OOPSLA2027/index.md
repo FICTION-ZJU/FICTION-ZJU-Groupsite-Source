@@ -1,6 +1,6 @@
 ---
 title: 'Operator-Valued Generating Functions for Classical-Quantum Programs'
-featured: true
+featured: false
 draft: false
 
 authors:
