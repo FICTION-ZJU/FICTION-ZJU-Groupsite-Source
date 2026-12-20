@@ -7,9 +7,9 @@ authors: [""]
 tags: ["Papers"]
 
 image:
-  focal_point: Center
-  fit: contain
-  preview_only: true
+  caption: ''
+  focal_point: 'top'
+  preview_only: false
 ---
 
 <!--more-->
