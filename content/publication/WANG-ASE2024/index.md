@@ -54,6 +54,8 @@ links:
     icon: certificate
     name: "2nd Prize@ChinaSoft'24"
     url: "/files/Parf-ChinaSoft24.png"
+  - name: arXiv
+    url: https://arxiv.org/abs/2409.05794
 url_pdf: '/papers/ASE2024.pdf'
 url_code: 'https://hub.docker.com/r/parfdocker/parf'
 url_dataset: ''

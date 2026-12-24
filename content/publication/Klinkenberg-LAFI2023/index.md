@@ -52,6 +52,9 @@ summary: ''
 # links:
 # - name: ""
 #   url: ""
+links:
+  - name: arXiv
+    url: https://arxiv.org/abs/2302.00513
 url_pdf: '/papers/LAFI2023.pdf'
 url_code: 'https://github.com/LKlinke/Prodigy'
 url_dataset: ''

@@ -51,6 +51,8 @@ links:
     icon: stamp
     name: "Artifact Evaluated"
     url: "https://doi.org/10.5281/zenodo.12532389"
+  - name: arXiv
+    url: https://arxiv.org/abs/2405.11535
 url_pdf: '/papers/FM2024.pdf'
 url_code: ''
 url_dataset: ''

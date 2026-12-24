@@ -53,6 +53,9 @@ summary: ''
 # links:
 # - name: ""
 #   url: ""
+links:
+  - name: arXiv
+    url: https://arxiv.org/abs/1510.05201
 url_pdf: '/papers/INFCOMP2026.pdf'
 url_code: 'https://github.com/Chenms404/MPPs'
 url_dataset: ''

@@ -49,6 +49,9 @@ summary: ''
 #links:
 #  - name: ""
 #    url: ""
+links:
+  - name: arXiv
+    url: https://arxiv.org/abs/1905.11625
 url_pdf: '/papers/CADE-27.pdf'
 url_code: 'https://notebookarchive.org/nil-learning-nonlinear-interpolants--2021-08-5lcsyb7/'
 url_dataset: ''

@@ -47,13 +47,16 @@ tags:
 # Summary. An optional shortened abstract.
 summary: ''
 
+links:
+  - name: arXiv
+    url: https://arxiv.org/abs/2605.12374
 url_pdf: '/papers/GAP2026.pdf'
 url_code: ''
 url_dataset: ''
 url_poster: ''
 url_project: ''
 url_slides: ''
-url_source: 'https://arxiv.org/abs/2605.12374'
+url_source: ''
 url_video: ''
 
 # Featured image

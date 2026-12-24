@@ -59,6 +59,8 @@ links:
     icon: rocket
     name: "Pulp Fiction"
     url: "/pulp/20-06-04-pulp-sdes/"
+  - name: arXiv
+    url: https://arxiv.org/abs/2006.01858
 url_pdf: '/papers/CAV2020.pdf'
 url_code: ''
 url_dataset: ''

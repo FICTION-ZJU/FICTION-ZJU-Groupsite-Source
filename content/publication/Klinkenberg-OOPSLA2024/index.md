@@ -56,6 +56,8 @@ links:
     icon: stamp
     name: "Artifact Evaluated"
     url: "https://github.com/LKlinke/Prodigy"
+  - name: arXiv
+    url: https://arxiv.org/abs/2307.07314
 url_pdf: '/papers/OOPSLA2024.pdf'
 url_code: ''
 url_dataset: ''

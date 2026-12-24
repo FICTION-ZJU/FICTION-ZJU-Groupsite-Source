@@ -55,6 +55,8 @@ links:
     icon: stamp
     name: "Artifact Evaluated"
     url: "https://github.com/Chenms404/BMI-DC"
+  - name: arXiv
+    url: https://arxiv.org/abs/2105.14311
 url_pdf: '/papers/CAV2021-a.pdf'
 url_code: ''
 url_dataset: ''

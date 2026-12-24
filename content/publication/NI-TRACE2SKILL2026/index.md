@@ -46,13 +46,16 @@ tags:
 # Summary. An optional shortened abstract.
 summary: ''
 
+links:
+  - name: arXiv
+    url: https://arxiv.org/abs/2603.25158
 url_pdf: '/papers/Trace2Skill2026.pdf'
 url_code: ''
 url_dataset: ''
 url_poster: ''
 url_project: ''
 url_slides: ''
-url_source: 'https://arxiv.org/abs/2603.25158'
+url_source: ''
 url_video: ''
 
 # Featured image

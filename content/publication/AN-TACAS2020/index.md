@@ -57,6 +57,8 @@ links:
     icon: certificate
     name: "Springer High-Impact Paper"
     url: "https://www.springernature.com/de/researchers/campaigns/chinese-research/computer-science#browse-the-book-chapters"
+  - name: arXiv
+    url: https://arxiv.org/abs/1910.10680
 url_pdf: '/papers/TACAS2020.pdf'
 url_code: ''
 url_dataset: ''

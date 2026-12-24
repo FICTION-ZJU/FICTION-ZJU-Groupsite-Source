@@ -54,6 +54,9 @@ summary: ''
 # links:
 # - name: ""
 #   url: ""
+links:
+  - name: arXiv
+    url: https://arxiv.org/abs/2209.09703
 url_pdf: '/papers/INFCOMP2022.pdf'
 url_code: 'https://github.com/Chenms404/BMI-DC'
 url_dataset: ''

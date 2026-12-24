@@ -60,6 +60,8 @@ links:
     icon: stamp
     name: "Artifact Evaluated"
     url: "https://doi.org/10.5281/zenodo.18768810"
+  - name: arXiv
+    url: https://arxiv.org/abs/2512.24594
 url_pdf: '/papers/OOPSLA2026-a.pdf'
 url_code: 'https://zenodo.org/records/17296158'
 url_dataset: ''

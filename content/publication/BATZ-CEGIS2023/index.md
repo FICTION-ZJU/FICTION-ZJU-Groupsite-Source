@@ -55,6 +55,8 @@ links:
     icon: stamp
     name: "Artifact Evaluated"
     url: "https://github.com/moves-rwth/cegispro2"
+  - name: arXiv
+    url: https://arxiv.org/abs/2205.06152
 url_pdf: '/papers/TACAS2023.pdf'
 url_code: ''
 url_dataset: ''

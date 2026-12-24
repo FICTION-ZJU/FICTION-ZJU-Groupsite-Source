@@ -53,6 +53,9 @@ summary: ''
 # links:
 # - name: ""
 #   url: ""
+links:
+  - name: arXiv
+    url: https://arxiv.org/abs/2209.07936
 url_pdf: '/papers/TIFS2026.pdf'
 url_code: ''
 url_dataset: ''

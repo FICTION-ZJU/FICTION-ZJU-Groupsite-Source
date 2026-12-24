@@ -46,10 +46,11 @@ tags:
 # Summary. An optional shortened abstract.
 summary: ''
 
-#TODO Add links
-# links:
-# - name: ""
-#   url: ""
+links:
+  - icon_pack: fas
+    icon: rocket
+    name: "Pulp Fiction"
+    url: "/pulp/25-12-29-pulp-fm-in-china/"
 url_pdf: '/papers/FAC2025.pdf'
 url_code: ''
 url_dataset: ''

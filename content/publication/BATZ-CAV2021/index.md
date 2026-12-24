@@ -58,6 +58,8 @@ links:
     icon: rocket
     name: "Pulp Fiction"
     url: "/pulp/21-04-18-pulp-k-induction/"
+  - name: arXiv
+    url: https://arxiv.org/abs/2105.14100
 url_pdf: '/papers/CAV2021-b.pdf'
 url_code: ''
 url_dataset: ''

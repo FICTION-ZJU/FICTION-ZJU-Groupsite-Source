@@ -58,6 +58,9 @@ summary: ''
 # links:
 # - name: ""
 #   url: ""
+links:
+  - name: arXiv
+    url: https://arxiv.org/abs/2406.06600
 url_pdf: '/papers/IJCAI2025.pdf'
 url_code: 'https://github.com/Xxxxxsun/RuleGPT'
 url_dataset: 'https://huggingface.co/datasets/Xfgll/SRR-Eval'

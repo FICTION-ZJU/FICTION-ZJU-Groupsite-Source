@@ -16,7 +16,7 @@ authors:
 
 date: '2026-05-04T00:00:00Z'
 
-doi: ''
+doi: '10.1109/ICASSP55912.2026.11464789'
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2017-01-01T00:00:00Z'
@@ -28,7 +28,7 @@ publishDate: '2017-01-01T00:00:00Z'
 publication_types: ['1']
 
 # Publication name and optional abbreviated publication name.
-publication: In *ICASSP 2026* (Oral)
+publication: In *ICASSP 2026*
 publication_short: In *ICASSP 2026*
 
 abstract: "Humans can retain old knowledge while learning new information, but Large Language Models (LLMs) often suffer from catastrophic forgetting when post-pretrained or supervised fine-tuned (SFT) on domain-specific data. Moreover, for Multimodal Large Language Models (MLLMs) which are composed of the LLM base and visual projector (e.g. LLaVA), a significant decline in performance on language benchmarks was observed compared to their single-modality counterparts. To address these challenges, we introduce a novel model-agnostic self-decompression method, Tree Generation (TG), that decompresses knowledge within LLMs into the training corpus. This paper focuses on TG-SFT, which can synthetically generate SFT data for the instruction tuning steps. By incorporating the dumped corpus during SFT for MLLMs, we significantly reduce the forgetting problem."
@@ -43,13 +43,16 @@ tags:
 # Summary. An optional shortened abstract.
 summary: ''
 
+links:
+  - name: arXiv
+    url: https://arxiv.org/abs/2406.11354
 url_pdf: '/papers/ICASSP2026-Self-Decompression.pdf'
 url_code: ''
 url_dataset: ''
 url_poster: ''
 url_project: ''
 url_slides: ''
-url_source: 'https://arxiv.org/abs/2406.11354'
+url_source: ''
 url_video: ''
 
 # Featured image

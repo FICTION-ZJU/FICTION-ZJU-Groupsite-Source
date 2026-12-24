@@ -49,6 +49,9 @@ summary: ''
 #links:
 #  - name: ""
 #    url: ""
+links:
+  - name: arXiv
+    url: https://arxiv.org/abs/1601.04802
 url_pdf: '/papers/IJCAR2016.pdf'
 url_code: 'http://lcs.ios.ac.cn/~chenms/tools/InterCQI_v1.1.tar.bz2'
 url_dataset: ''

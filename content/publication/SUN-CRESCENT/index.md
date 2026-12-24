@@ -52,6 +52,9 @@ summary: ''
 # links:
 # - name: ""
 #   url: ""
+links:
+  - name: arXiv
+    url: https://arxiv.org/abs/2502.13441
 url_pdf: '/papers/ACL2025.pdf'
 url_code: ''
 url_dataset: ''

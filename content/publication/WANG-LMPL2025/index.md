@@ -52,6 +52,9 @@ summary: ''
 # links:
 # - name: ""
 #   url: ""
+links:
+  - name: arXiv
+    url: https://arxiv.org/abs/2508.14532
 url_pdf: '/papers/LMPL2025.pdf'
 url_code: ''
 url_dataset: ''

@@ -17,7 +17,7 @@ authors:
 date: '2026-09-29T00:00:00Z'
 #lastmod: 2021-10-07T18:49:05-06:00
 
-doi: '10.1145/3837779.38381'
+doi: '10.1145/3837779.3838167'
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2017-01-01T00:00:00Z'
@@ -29,8 +29,8 @@ publishDate: '2017-01-01T00:00:00Z'
 publication_types: ['1']
 
 # Publication name and optional abbreviated publication name.
-publication: 'In *eBPF 2026*'
-publication_short: 'In *eBPF 2026*'
+publication: In *eBPF 2026*
+publication_short: In *eBPF 2026*
 
 
 abstract: 'eBPF has become a widely-used mechanism for extending the Linux kernel, and recent standardization efforts have produced the first draft of eBPF ISA standard. However, eBPF still lacks a formal reference specification with rigorous semantics. This paper presents a Sail formalization of Linux eBPF ISA based on Linux 7.1. The model covers all sequential instructions in the Linux eBPF. From the same Sail source, we generate a human-readable formal specification document and Rocq definitions, while we provide a handwritten Rocq driver with a CompCert-based memory adapter to execute the generated semantics.'
