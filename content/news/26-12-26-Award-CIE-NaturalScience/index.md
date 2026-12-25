@@ -1,6 +1,6 @@
 ---
 title: CIE Natural Science Award (First Prize) Received
-summary: "The project \"Foundational Theories for Formal Verification of Complex Safety-Critical Systems\" has been awarded the First Prize of the Natural Science Award of the Chinese Institute of Electronics (CIE)."
+summary: "Our research project has been awarded the First Prize of the Natural Science Award of the Chinese Institute of Electronics."
 date: 2026-12-26
 
 authors: [""]
@@ -11,7 +11,7 @@ tags: ["Awards"]
 image:
   caption: ''
   focal_point: 'Smart'
-  preview_only: true
+  preview_only: false
 ---
 
 <!--more-->
