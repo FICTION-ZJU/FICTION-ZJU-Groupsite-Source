@@ -1,7 +1,7 @@
 ---
 title: CIE Natural Science Award (First Prize) Received
 summary: "Our research project has been awarded the First Prize of the Natural Science Award of the Chinese Institute of Electronics."
-date: 2026-12-26
+date: 2026-12-27
 
 authors: [""]
 # authors: ["Mingshuai Chen"]
