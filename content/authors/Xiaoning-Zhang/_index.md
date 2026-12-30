@@ -64,7 +64,7 @@ education:
 social:
   - icon: envelope
     icon_pack: fas
-    link: mailto:15888917616@163.com
+    link: mailto:zhangxiaoning@zju.edu.cn
   - icon: github
     icon_pack: fab
     link: https://github.com/WeiChenNian

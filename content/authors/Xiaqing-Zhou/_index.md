@@ -66,7 +66,7 @@ education:
 social:
   - icon: envelope
     icon_pack: fas
-    link: mailto:12421311@zju.edu.cn
+    link: mailto:xq.zhou@zju.edu.cn
   - icon: github
     icon_pack: fab
     link: https://github.com/Crazyqing

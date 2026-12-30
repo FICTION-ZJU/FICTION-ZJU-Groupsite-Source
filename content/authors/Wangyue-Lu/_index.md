@@ -67,11 +67,10 @@ education:
 social:
   - icon: envelope
     icon_pack: fas
-    link: mailto:luwangyue63@gmail.com
+    link: mailto:wangyue.lu@zju.edu.cn
   - icon: github
     icon_pack: fab
     link: https://github.com/kahvia0526
 ---
- 
-I am currently a member of the [Formal Verification Group](/) under the supervision of Dr. [Mingshuai Chen](https://fiction-zju.github.io/author/mingshuai-chen/) and will pursue an M.Sc. degree in Software Engineering starting in September 2026. My research interests include **AI for Formal Methods (AI4FM)**, **Automated Verification**, **Static Analysis**. I am particularly interested in exploring the integration of artificial intelligence and formal methods to advance program synthesis, verification, and the development of reliable software systems.
 
+I am currently a member of the [Formal Verification Group](/) under the supervision of Dr. [Mingshuai Chen](https://fiction-zju.github.io/author/mingshuai-chen/) and will pursue an M.Sc. degree in Software Engineering starting in September 2026. My research interests include **AI for Formal Methods (AI4FM)**, **Automated Verification**, **Static Analysis**. I am particularly interested in exploring the integration of artificial intelligence and formal methods to advance program synthesis, verification, and the development of reliable software systems.

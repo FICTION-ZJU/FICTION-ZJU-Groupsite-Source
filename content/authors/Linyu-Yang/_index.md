@@ -68,7 +68,7 @@ education:
 social:
   - icon: envelope
     icon_pack: fas
-    link: mailto:yly1228@foxmail.com
+    link: mailto:linyu.yang@zju.edu.cn
   - icon: github
     icon_pack: fab
     link: https://github.com/godalin
