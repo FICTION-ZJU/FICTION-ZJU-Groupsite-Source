@@ -64,7 +64,7 @@ education:
 social:
   - icon: envelope
     icon_pack: fas
-    link: 15888917616@163.com
+    link: mailto:15888917616@163.com
   - icon: github
     icon_pack: fab
     link: https://github.com/WeiChenNian
