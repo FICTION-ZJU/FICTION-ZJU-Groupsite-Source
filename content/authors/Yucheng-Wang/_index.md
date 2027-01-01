@@ -65,7 +65,7 @@ education:
 social:
   - icon: envelope
     icon_pack: fas
-    link: mailto:tltwyc@zju.edu.cn
+    link: mailto:wycheng@zju.edu.cn
   - icon: github
     icon_pack: fab
     link: https://github.com/tltwyc
