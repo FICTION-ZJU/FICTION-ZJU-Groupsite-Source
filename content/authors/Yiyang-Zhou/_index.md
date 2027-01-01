@@ -67,7 +67,7 @@ education:
 social:
   - icon: envelope
     icon_pack: fas
-    link: mailto:zyy2542013045@163.com
+    link: mailto:yiyangzhou@zju.edu.cn
   - icon: github
     icon_pack: fab
     link: https://github.com/TheDarrrkForest
